@@ -1,5 +1,7 @@
 # Overview
-[Home](home)
+[Home](home)[Installation](installation)
+
+[
 # Routes
 [Basic Routing](Basic-Routing)
 
