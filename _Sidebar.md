@@ -1,6 +1,6 @@
 # Overview
 ### [Home](home)
 # Routes
-[Basic Routing](routing)
-[Basic Routing](home)
-[View Routes](home)
+[Basic Routing](Basic-Routing)
+
+[View Routes](View-Routes)
