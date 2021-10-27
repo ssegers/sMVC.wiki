@@ -2,6 +2,4 @@ Most of the time a route will have to perform some logic instead of just showing
 
 For simple logic it can be included directly in the route through a function call.
 
-Router::get('/contact', function(){
-
-});
+`Router::get('/contact', function(){});`
