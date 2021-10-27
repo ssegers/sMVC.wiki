@@ -2,10 +2,10 @@ If your route only needs to return a view, you have to use the Router::get metho
 
 `Router::get('/', 'welcome');`
 
-This means that the root of the applicationURL will point to the 'welcome.php' page in the application/views map.
+This route example means that the root of the applicationURL will point to the 'welcome.php' page in the application/views map.
 
-In addition, you may provide an array of data to pass to the view as an optional third argument.
+In addition, you can provide an array of data to pass to the view as an optional third argument.
 
 `Router::get('/home','layouts/home',['name'=>'Roscoe Johns']);`
 
-This means that url/home points to application/views/home.php and that the home.php page has a variable $name and this variable gets the value 'Roscoe Johns'.
+This route example means that url/home points to application/views/home.php and that the home.php page has a variable $name and this variable gets the value 'Roscoe Johns'.
